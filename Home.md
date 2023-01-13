@@ -3,9 +3,9 @@ If you have any questions feel free to ask me on the product page or send me an 
 
 # **How to use :**
 
-The plugin has two functions: ***Read file*** and ***Save file***
+The plugin has three functions: ***Read file*** , ***Save file*** and ***Delete file***
 ***
-## 1.   **Read file:**
+## 1. **Read file:**
 
 >- **Display name** : "Read file"
 >- **Keywords** : "Read Load File "
@@ -73,6 +73,34 @@ Situation | Message
 -- | -- 
 Can't save file | "Failed to save file: Path is invalid"
 Successfully saved file | "Successfully saved file"
+
+***
+
+## 1. **Delete file:**
+
+![](https://i.ibb.co/7CvrfQg/image.png)
+
+### Inputs: 
+
+Name | Type | Description
+-- | -- | --
+File path | String | The file path
+| | | The path must be in this format ‪***Disk:\Folder\File.txt*** (or any other text extension)
+
+### Outputs:
+
+Name | Type | Description
+-- | -- | --
+Success | Boolean |- Returns true if the file was successfully deleted
+| | | - Returns false if the file could not be deleted
+Info message | String | Outputs a message depending on what happened
+
+### Info messages : 
+
+Situation | Message
+-- | -- 
+Could not delete file | "Could not find file"
+Successfully deleted file | "File deleted successfully"
 
 ---
 
