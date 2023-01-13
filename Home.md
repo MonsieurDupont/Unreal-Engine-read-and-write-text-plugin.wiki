@@ -80,6 +80,10 @@ Successfully saved file | "Successfully saved file"
 
 ## 1. **Delete file:**
 
+>- **Display name** : "Delete file"
+>- **Keywords** : "Delete Remove File "
+>- **Category** : "Read write file" 
+
 ![](https://i.ibb.co/7CvrfQg/image.png)
 
 ### Inputs: 
