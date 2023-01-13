@@ -4,7 +4,9 @@ If you have any questions feel free to ask me on the product page or send me an 
 # **How to use :**
 
 The plugin has three functions: ***Read file*** , ***Save file*** and ***Delete file***
+
 ***
+
 ## 1. **Read file:**
 
 >- **Display name** : "Read file"
@@ -113,3 +115,5 @@ To change the Info Messages, you have to open the ***ReadWritePluginBPLibrary***
 
 
 
+
+***
