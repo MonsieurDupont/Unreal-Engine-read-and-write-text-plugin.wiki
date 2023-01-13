@@ -1,3 +1,6 @@
+
+If you have any questions feel free to ask me on the product page or send me an email at *tacosspatial@gmail.com* . 
+
 # **How to use :**
 
 The plugin has two functions: ***Read file*** and ***Save file***
