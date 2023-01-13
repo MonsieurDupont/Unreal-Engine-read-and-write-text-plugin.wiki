@@ -1,13 +1,13 @@
 
 If you have any questions feel free to ask me on the product page or send me an email at *tacosspatial@gmail.com* . 
 
-# **How to use :**
+# **How to use**
 
 The plugin has three functions: ***Read file*** , ***Save file*** and ***Delete file***
 
 ***
 
-## 1. **Read file:**
+## 1. **Read file**
 
 >- **Display name** : "Read file"
 >- **Keywords** : "Read Load File "
@@ -15,7 +15,7 @@ The plugin has three functions: ***Read file*** , ***Save file*** and ***Delete 
 
 ![](https://i.ibb.co/DgyX8bh/image.png) 
 
-**Code example**: 
+**Code example** 
 
 ![Code example ](https://i.ibb.co/zRhWQyd/image-2023-01-13-184718003.png)
 ### Inputs:
@@ -35,7 +35,7 @@ Empty text | Boolean | - Returns true if the text is empty
 | | | - Returns false if the text is not empty
 Return value | String | The read text from the file 
 
-### Info messages : 
+### Info messages  
 
 Situation | Message
 -- | -- 
@@ -45,7 +45,7 @@ Successfully read file | "Successfully read file"
 Empty file | "Successfully read file but file is empty"
 ***
 
-## 2. **Save file** : 
+## 2. **Save file** 
 
 >- **Display name** : "Save file"
 >- **Keywords** : "Save Write File "
@@ -53,7 +53,7 @@ Empty file | "Successfully read file but file is empty"
 
 ![](https://i.ibb.co/8b1J5cJ/image-2023-01-13-183444106.png)
 
-### Inputs: 
+### Inputs
 
 Name | Type | Description
 -- | -- | --
@@ -61,7 +61,7 @@ File path | String | The file path
 | | | The path must be in this format ‪***Disk:\Folder\File.txt*** (or any other text extension)
 String to save | String | The string to be saved in the file
 
-### Outputs:
+### Outputs
 
 Name | Type | Description
 -- | -- | --
@@ -69,7 +69,7 @@ Success | Boolean |- Returns true if the file was saved successfully
 | | | - Returns false if the file could not be saved
 Info message | String | Outputs a message depending on what happened
 
-### Info messages : 
+### Info messages  
 
 Situation | Message
 -- | -- 
@@ -78,7 +78,7 @@ Successfully saved file | "Successfully saved file"
 
 ***
 
-## 1. **Delete file:**
+## 1. **Delete file**
 
 >- **Display name** : "Delete file"
 >- **Keywords** : "Delete Remove File "
@@ -86,14 +86,14 @@ Successfully saved file | "Successfully saved file"
 
 ![](https://i.ibb.co/7CvrfQg/image.png)
 
-### Inputs: 
+ ### Inputs
 
 Name | Type | Description
 -- | -- | --
 File path | String | The file path
 | | | The path must be in this format ‪***Disk:\Folder\File.txt*** (or any other text extension)
 
-### Outputs:
+ ### Outputs
 
 Name | Type | Description
 -- | -- | --
@@ -101,7 +101,7 @@ Success | Boolean |- Returns true if the file was successfully deleted
 | | | - Returns false if the file could not be deleted
 Info message | String | Outputs a message depending on what happened
 
-### Info messages : 
+ ### Info messages 
 
 Situation | Message
 -- | -- 
