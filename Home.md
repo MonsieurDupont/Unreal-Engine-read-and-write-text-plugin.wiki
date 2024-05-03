@@ -3,9 +3,21 @@ If you have any questions feel free to ask me on the product page or send me an 
 
 # **How to use**
 
-The plugin has three functions: ***Read file*** , ***Save file*** and ***Delete file***
+The plugin has 9 functions: 
 
-***
+Read, write and delete file using a path
+
+     * ***Read file from path*** , ***Save file to path*** and ***Delete file from path***
+
+Opens the dialog windows to open a file or a folder and to save a file
+
+     * ***Open file window*** , ***Open folder window*** and ***Save file window***
+
+Blueprint library functions combining the other functions for easy use 
+
+     * ***Open file*** , ***Open files*** and ***Save file***
+
+
 
 ## 1. **Read file**
 
@@ -13,9 +25,7 @@ The plugin has three functions: ***Read file*** , ***Save file*** and ***Delete 
 >- **Keywords** : "Read Load File "
 >- **Category** : "Read write file" 
 
-![](https://i.ibb.co/DgyX8bh/image.png) 
-
-**Code example** 
+![](https://i.ibb.co/DgyX8bh/image.png)  
 
 ![Code example ](https://i.ibb.co/zRhWQyd/image-2023-01-13-184718003.png)
 ### Inputs:
@@ -120,4 +130,5 @@ To change the Info Messages, you have to open the ***ReadWritePluginBPLibrary***
 
 
 
-***
+
+
